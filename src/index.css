@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+:root {
+    @apply bg-neutral-900;
+    @apply text-white;
+}
+
